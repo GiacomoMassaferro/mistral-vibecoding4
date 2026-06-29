@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wall Text to Checklist Converter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+    <div class="container py-5">
+        <header class="mb-4">
+            <h1 class="text-center">Wall Text to Checklist Converter</h1>
+            <p class="text-center text-muted">Powered by Mistral AI</p>
+        </header>
+
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Mistral API Key</h5>
+            </div>
+            <div class="card-body">
+                <div class="input-group mb-3">
+                    <input type="password" id="apiKeyInput" class="form-control" placeholder="Enter your Mistral API key">
+                    <button id="saveApiKeyBtn" class="btn btn-primary">Save Key</button>
+                </div>
+                <div id="apiKeyStatus" class="text-muted small"></div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card shadow-sm h-100">
+                    <div class="card-header bg-light">
+                        <h5 class="mb-0">Input Text</h5>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <textarea id="inputText" class="form-control flex-grow-1" rows="10" placeholder="Paste your wall text here..."></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm h-100">
+                    <div class="card-header bg-light d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">Checklist Output</h5>
+                        <button id="copyBtn" class="btn btn-sm btn-outline-secondary">Copy</button>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <textarea id="outputText" class="form-control flex-grow-1" rows="10" placeholder="Your checklist will appear here..." readonly></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-grid gap-2 mt-4">
+            <button id="generateBtn" class="btn btn-primary btn-lg">
+                <span id="generateBtnText">Generate Checklist</span>
+                <span id="generateBtnSpinner" class="spinner-border spinner-border-sm d-none" role="status"></span>
+            </button>
+        </div>
+
+        <div id="errorAlert" class="alert alert-danger mt-3 d-none" role="alert"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="assets/main.js" defer></script>
+</body>
+</html>

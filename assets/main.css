@@ -1,0 +1,79 @@
+/* Custom styles for Wall Text to Checklist Converter */
+
+body {
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    padding: 1rem 1.25rem;
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+textarea.form-control {
+    min-height: 200px;
+    resize: vertical;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#inputText {
+    background-color: #fff;
+}
+
+#outputText {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+#generateBtn {
+    height: 50px;
+}
+
+#generateBtnSpinner {
+    margin-left: 8px;
+}
+
+#copyBtn {
+    flex-shrink: 0;
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .row g-4 {
+        gap: 1rem !important;
+    }
+    
+    .card-body d-flex.flex-column {
+        height: auto !important;
+    }
+    
+    textarea.form-control {
+        min-height: 150px;
+    }
+}
